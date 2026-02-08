@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AVL Visualizer</title>
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app">
+
+    <h1>AVL Tree Visualizer</h1>
+
+    <div class="panel">
+        <input type="number" id="num" placeholder="Enter value">
+        <button onclick="insertValue()">Insert</button>
+        <button class="clear" onclick="clearTree()">Clear</button>
+    </div>
+
+    <div id="msg"></div>
+
+    <div class="tree-container">
+        <svg id="lines"></svg>
+        <div id="tree"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
